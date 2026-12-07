@@ -1,0 +1,14 @@
+name: Test Git Work Flow
+
+on: 
+     push:
+          branches: [ main ]
+
+jobs:
+     PWD-IT:
+         runs-on: ubuntu-24.04
+
+         steps:
+              - name: Build
+                run: echo "Hello Task is Executed"
+   
